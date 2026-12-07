@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 67.54 67.54">
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <polygon points="24.15 33.77 24.15 39.98 43.39 39.98 43.39 33.77 33.77 18.5 24.15 33.77"/>
+      <path d="M0,0v67.54h67.54V0H0ZM43.39,57.29v-7.92h-19.24v7.92h-10.74v-23.52s15.58-23.52,15.58-23.52h9.55l15.59,23.52v23.52S43.39,57.29,43.39,57.29Z"/>
+    </g>
+  </g>
+</svg>
